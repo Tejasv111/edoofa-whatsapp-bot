@@ -1,0 +1,6 @@
+flask
+twilio
+google-genai
+gspread
+oauth2client
+gunicorn
